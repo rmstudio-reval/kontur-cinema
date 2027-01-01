@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; media-src 'self'; object-src 'none'; form-action 'none'; connect-src 'none'; base-uri 'none'">
+<title>Контур Cinema — Полировка кузова · Екатеринбург</title>
+<meta name="description" content="Демо студии детейлинга «Контур». Сравните результат полировки и подберите уход для автомобиля по двум вопросам.">
+<meta property="og:title" content="Контур · Полировка кузова">
+<meta property="og:description" content="Сравните отражения до и после полировки. Интерактивная демоверсия студии детейлинга.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23091212'/%3E%3Cpath d='M6 48L18 16M13 48L25 16M20 48L32 16M26 32L50 16H57L33 32L48 48H41L26 32Z' fill='none' stroke='%23ffc38e' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="./style.css">
+<script defer src="./site.js"></script>
+</head>
+<body><main>
+<div id="top"><section class="hero"><div class="cinema"><video muted playsinline webkit-playsinline loop preload="none" fetchpriority="high" aria-label="Изумрудное купе выезжает из темноты"><source src="./drive-small.mp4" type="video/mp4" media="(max-width: 800px)"><source src="./cinema.mp4" type="video/mp4"></video><img fetchpriority="high" class="poster" src="./cover.jpg" alt="Изумрудное купе под светом ламп в студии"><video class="pad" muted playsinline loop preload="none" aria-label="Полировальная машинка в работе" poster="./frame-f0bfabdde.jpg"><source src="./polish.mp4" type="video/mp4"></video></div><header><a class="logo" href="#top"><svg width="51" height="38" viewBox="0 0 58 40" fill="none" stroke="currentColor" stroke-width="3.2" aria-hidden="true"><path d="M3 36L15 4M10 36L22 4M17 36L29 4M23 20L47 4H54L30 20L45 36H38L23 20Z"/></svg>КОНТУР</a><nav id="links"><a href="#effect">Результат</a><a href="#choice">Подбор ухода</a><a href="#process">Как работаем</a><a href="#faq">Вопросы</a><a href="#contact">Написать</a></nav><div class="tools"><span class="demoLabel">Демо</span><button id="motion" aria-label="Анимация" title="Включить или отключить анимацию" aria-pressed="true"></button><button id="menu" aria-label="Меню" aria-expanded="false" aria-controls="links">☰</button></div></header>
+<div class="intro"><div class="story"><div><div class="tag">Екатеринбург &nbsp; / &nbsp; Студия детейлинга</div><h1>Полировка<br><em>кузова</em></h1><p>Покажем результат на одном участке. Вы решите, продолжать ли работу.</p></div><div class="chapter"><div class="tag">Контур / Полировка</div><h2>Работа<br><em>со светом</em></h2><p>Подбираем пасту и круг. Проверяем блеск под лампой.</p></div></div><button type="button" class="cta" id="start" aria-haspopup="dialog" aria-controls="finder"><svg width="26" height="26" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 3C11 12 10 13 2 14C10 15 11 16 12 25C13 16 14 15 22 14C14 13 13 12 12 3Z"/><path d="M22 1V9M18 5H26M22 20V26M19 23H25"/></svg><span>Подобрать уход</span><small>2 вопроса</small></button></div>
+<div class="bottom"><div class="channels" id="quick"></div><div class="chapterNumber"><b>01</b><span></span>06</div></div></section></div><div class="meter" aria-hidden="true"></div>
+<section id="effect"><div class="tag">02 / Результат</div><div class="row"><h2>До <em>и после</em></h2><p>Сдвиньте разделитель и сравните отражения.</p></div>
+<div class="photo"><img loading="lazy" decoding="async" src="./frame-d0e42862f.jpg" alt="Отражение световых полос на лаке капота"><div class="rough"><canvas width="1400" height="600"></canvas></div><span>До</span><span>После</span><div class="line"></div><input type="range" min="0" max="100" value="50" aria-label="Доля поверхности до полировки" aria-describedby="hint"></div><p class="note" id="hint">Иллюстрация. Результат зависит от состояния лака.</p></section>
+<section id="choice" tabindex="-1"><div class="tag">03 / Подбор ухода</div><h2>Какой уход <em>подойдёт?</em></h2><div class="row"><div><h3>Где заметен дефект?</h3><div class="options" role="group" aria-label="Зона"><button aria-pressed="true">Весь кузов</button><button aria-pressed="false">Одна деталь</button></div><h3>Что видно на свету?</h3><div class="options" role="group" aria-label="Дефект"><button aria-pressed="true">Тусклый цвет</button><button aria-pressed="false">Сетка рисок</button><button aria-pressed="false">Глубокая царапина</button></div></div>
+<div class="box"><div class="tag">Рекомендация</div><svg class="plan" viewBox="0 0 440 118" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+<path id="shell" d="M14 87L18 60Q26 43 114 38L185 12Q240 -1 292 15L361 39L413 45L423 80L371 91C370 43 302 43 302 93L131 93C131 43 63 43 62 91Z"/>
+<path fill="#18382f" d="M139 38L190 17Q243 4 282 18L324 39Z"/><path d="M30 61L119 48L357 44L414 49M233 12V39M345 38L295 48L286 87L256 88M136 85L271 74M17 61L60 57L37 70H15"/>
+<path id="door" d="M150 48L245 46L232 86L150 87Q141 59 150 48Z"/><path d="M209 54H227"/>
+<circle cx="97" cy="85" r="28"/><circle cx="337" cy="85" r="28"/><circle cx="97" cy="85" r="18"/><circle cx="337" cy="85" r="18"/></svg><div aria-live="polite"><h3 id="rec"></h3><p id="advice"></p></div><div class="channels" id="planChat"></div><p class="note">Учебные чаты · Без отправки</p></div></div></section>
+<section class="work" id="process"><div class="tag">04 / Как работаем</div><h2>От осмотра <em>до выдачи</em></h2><div class="steps"><article><div class="shot" role="img" aria-label="Осмотр лака под светом ручной лампы"></div><h3><b>01</b>Осмотр</h3><p>Очищаем кузов, осматриваем кромки и следы моек под лампой.</p></article><article><div class="shot" role="img" aria-label="Работа полировальной машинкой"><video aria-hidden="true" muted playsinline preload="none" src="./polish.mp4"></video></div><h3><b>02</b>Пробный участок</h3><p>Показываем эффект на одной детали. Согласуем объём, цену и срок.</p></article><article><div class="shot" role="img" aria-label="Мастер протирает кузов микрофиброй"></div><h3><b>03</b>Финишная проверка</h3><p>После полировки вместе проверяем кузов под разными углами.</p></article></div></section><section class="row" id="faq"><div><div class="tag">05 / Вопросы</div><h2>Перед <em>визитом</em></h2><div class="detail"><img loading="lazy" decoding="async" src="./frame-1acf6a05c.jpg" alt="Полировальный круг на зелёном капоте"></div></div><div>
+<details><summary>Какие фото сделать?</summary><p>Снимите сухую деталь целиком и крупно под углом к свету.</p></details>
+<details><summary>Можно убрать любую царапину?</summary><p>Нет. Если задет слой краски или грунт, может понадобиться ремонт.</p></details>
+<details><summary>От чего зависят цена и срок?</summary><p>От площади, состояния лака и числа проходов. Уточним после пробы.</p></details>
+<details><summary>Защитное покрытие входит?</summary><p>Покрытие подбираем отдельно. Полировка не защищает от новых царапин.</p></details></div></section>
+<section id="contact"><div class="tail"></div><svg class="signature" viewBox="0 0 600 300" aria-hidden="true"><path d="M20 330Q80 50 340 91T650 0"/><path d="M29 330Q89 50 348 91T650 0"/><path d="M38 330Q98 50 356 91T650 0"/><path d="M47 330Q107 50 364 91T650 0"/><path d="M56 330Q116 50 372 91T650 0"/><path d="M65 330Q125 50 380 91T650 0"/><path d="M74 330Q134 50 388 91T650 0"/><path d="M83 330Q143 50 396 91T650 0"/><path d="M92 330Q152 50 404 91T650 0"/><path d="M101 330Q161 50 412 91T650 0"/><path d="M110 330Q170 50 420 91T650 0"/><path d="M119 330Q179 50 428 91T650 0"/><path d="M128 330Q188 50 436 91T650 0"/><path d="M137 330Q197 50 444 91T650 0"/><path d="M146 330Q206 50 452 91T650 0"/><path d="M155 330Q215 50 460 91T650 0"/><path d="M164 330Q224 50 468 91T650 0"/><path d="M173 330Q233 50 476 91T650 0"/></svg><div class="tag">06 / Связь со студией</div><h2>Напишите<br><em>мастеру</em></h2><p id="selection" hidden></p><div class="channels" id="finalChat"></div><p class="note">Демо вымышленной студии. Сообщения не отправляются, запись недоступна. Видео и изображения созданы с помощью ИИ.</p><footer><a class="backTop" href="#top">Наверх ↑</a><a class="logo" href="#top"><svg width="51" height="38" viewBox="0 0 58 40" fill="none" stroke="currentColor" stroke-width="3.2" aria-hidden="true"><path d="M3 36L15 4M10 36L22 4M17 36L29 4M23 20L47 4H54L30 20L45 36H38L23 20Z"/></svg>КОНТУР</a>Детейлинг · Екатеринбург</footer></section></main>
+<template id="channelTemplate">
+ <div role="group" aria-label="Подготовить сообщение без отправки" class="apps">
+ <button data-channel="WhatsApp" title="WhatsApp" aria-label="Подготовить текст для WhatsApp" aria-haspopup="dialog">
+  <svg aria-hidden="true" viewBox="0 0 32 32"><path d="M5 27l1.5-5A12 12 0 1 1 11 26Z" fill="none" stroke="currentColor" stroke-width="2.1"/><path fill="currentColor" d="M12.4 9.2c-.9-.2-1.6-.1-2.2.6C8.5 11.6 9 14 10 15.6c2.1 3.6 6 6.6 9.4 6.7 2 .1 3.5-1.3 3.3-3.1-.1-.5-2.8-1.8-3.4-1.9-.5-.1-.9.4-1.6 1.4-.3.4-.5.4-1 .2a10.4 10.4 0 0 1-4.1-3.7c-.2-.3-.1-.6.1-.8 1.4-1.5 1.4-1.5.8-2.9Z"/></svg>
+  <span>WhatsApp</span></button>
+ <button data-channel="Telegram" title="Telegram" aria-label="Подготовить текст для Telegram" aria-haspopup="dialog">
+  <svg aria-hidden="true" viewBox="0 0 32 32"><path fill="currentColor" d="M4.6 14.5 25.9 6c1.8-.6 2.4.1 2.1 2l-3.2 17c-.3 1.4-1.3 1.8-2.6 1l-7.9-5.8c-1-.7-.8-1.3-.1-2L23 10c.4-.4.1-.8-.5-.4L11 17c-.6.4-1.1.5-1.9.3l-4.6-1.4c-.9-.3-.9-1 0-1.4Z"/></svg>
+  <span>Telegram</span></button>
+ <button data-channel="MAX" title="MAX" aria-label="Подготовить текст для MAX" aria-haspopup="dialog">
+  <svg aria-hidden="true" viewBox="0 0 32 32"><path fill="currentColor" fill-rule="evenodd" d="M7 27c-4-.4-4.2-12-.7-17.5A12.1 12.1 0 1 1 12 27.1C9.9 26.4 9.4 28 7 27ZM10 22c1.8-1.6 3.3.8 6.7.8a6.8 6.8 0 1 0-6.7-8.6c-.7 2.4-.9 6 0 7.8Z"/></svg>
+  <span>MAX</span></button>
+ </div>
+ 
+</template>
+<dialog id="conversation" aria-labelledby="heading" aria-describedby="disclaimer">
+ <div class="chatTop"><span id="emblem"></span><div><h3 id="heading" tabindex="-1" autofocus>Контур</h3><span id="network"></span></div><button id="close" aria-label="Закрыть чат">×</button></div>
+ <div class="messages">
+  <p class="incoming">Здравствуйте! Что заметили на кузове?</p>
+  
+  
+ </div>
+ <div id="composer"><label for="draft">Черновик сообщения</label>
+ <textarea id="draft" rows="4" maxlength="300" autocomplete="off" spellcheck="false" aria-describedby="disclaimer" placeholder="Опишите состояние кузова…"></textarea>
+ <p id="disclaimer">Демо без отправки. Используйте вымышленные данные. При закрытии черновик удалится.</p>
+ <button type="button" id="copy" class="cta"><span>Скопировать текст</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2"/></svg></button>
+ <div id="state" role="status" aria-live="polite"></div></div>
+ <button type="button" id="resume" hidden>Вернуться к подбору</button>
+</dialog>
+<dialog id="finder" aria-labelledby="finderTitle">
+<div class="finderTop"><button id="previous" type="button">Назад</button><span id="part"></span><button id="dismiss" aria-label="Закрыть подбор" type="button">×</button></div>
+<div class="lineSteps" aria-hidden="true"><i></i><i></i></div>
+<h2 tabindex="-1" id="finderTitle"></h2>
+<div id="picks"></div>
+</dialog></body></html>
