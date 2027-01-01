@@ -62,6 +62,7 @@ jobs:
                       need(a['id'] and a['id'] not in self.ids, 'missing or duplicated ID')
                       self.ids.add(a['id'])
                   if tag == 'script':
+                      need('type' not in a and 'nomodule' not in a, 'expected classic script')
                       self.scripts.append(a.get('src'))
                   if tag == 'meta':
                       if a.get('name') == 'viewport':
@@ -123,7 +124,9 @@ jobs:
                   need(ref.startswith('./') and ref[2:] in EXPECTED, 'unexpected CSS asset')
               for name in ('style.css','site.js','index.html'):
                   need(not re.search(rb'-----BEGIN [A-Z ]*PRIVATE KEY-----|github_pat_|ghp_[A-Za-z0-9]{20,}|/Users/|AKIA[A-Z0-9]{16}', data[name]), 'sensitive marker')
-              subprocess.run(['node', '--check', 'site.js'], cwd=folder, stdout=subprocess.DEVNULL,
+              # Parse only. A classic browser script cannot contain top-level return or module syntax.
+              compiler = "new (require('node:vm').Script)(require('node:fs').readFileSync(0,'utf8'))"
+              subprocess.run(['node', '-e', compiler], input=data['site.js'], stdout=subprocess.DEVNULL,
                              stderr=subprocess.DEVNULL, check=True, timeout=15)
               print('PASS: expected 12 files, local assets, fragments, CSP, JS syntax')
 
