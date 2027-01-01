@@ -5,7 +5,41 @@ const $=s=>document.querySelector(s), photo=$('.photo'),rough=$('.rough'),range=
 rough.prepend(photo.querySelector('img').cloneNode(false));rough.firstChild.alt='';
 const ctx=$('canvas').getContext('2d');let seed=1234;function rand(){return (seed=seed*16807%2147483647)/2147483647}
 for(let i=0;i<6200;i++){ctx.beginPath();ctx.strokeStyle='rgba(235,249,255,'+rand()*.36+')';ctx.lineWidth=rand()*1.25;let a=rand()*6.28;ctx.arc(rand()*1500-50,rand()*700-50,30+rand()*200,a,a+.04+rand()*.41);ctx.stroke()}
-range.oninput=()=>photo.style.setProperty('--x',range.value+'%');
+function paintRange(){photo.style.setProperty('--x',range.value+'%')}
+let contact=null
+range.addEventListener('pointerdown',e=>{
+ if(e.pointerType==='touch'&&e.isPrimary)contact={id:e.pointerId,x:e.clientX,y:e.clientY,value:range.value,horizontal:false}
+})
+range.addEventListener('pointermove',e=>{
+ if(contact?.id!==e.pointerId||contact.horizontal)return
+ const dx=Math.abs(e.clientX-contact.x),dy=Math.abs(e.clientY-contact.y)
+ if(dx>6&&dx>dy){contact.horizontal=true;paintRange()}
+})
+range.addEventListener('input',()=>{if(!contact||contact.horizontal)paintRange()})
+function endRange(e){
+ if(contact?.id!==e.pointerId)return
+ if(e.type==='pointercancel'||(!contact.horizontal&&Math.abs(e.clientY-contact.y)>8))range.value=contact.value
+ contact=null
+ paintRange()
+}
+range.addEventListener('pointercancel',endRange)
+range.addEventListener('pointerup',endRange)
+
+// При смене шага второй тап в том же месте может попасть на другую кнопку.
+let lastTransition=null
+document.addEventListener('click',e=>{
+ if(!e.detail)return
+ const x=e.clientX,y=e.clientY,time=e.timeStamp
+ if(lastTransition && time-lastTransition.time<320 &&
+    Math.hypot(x-lastTransition.x,y-lastTransition.y)<22){
+  e.preventDefault()
+  e.stopImmediatePropagation()
+  return
+ }
+ const navigation=e.target.closest('#start,a[href="#choice"],.pick,[data-channel],#previous,#resume,#dismiss,#close')
+ lastTransition=navigation?{time,x,y}:null
+},true)
+
 const groups=[...document.querySelectorAll('.options')],dialog=$('dialog');
 function refresh(){
 const [zone,problem]=groups.map(g=>g.querySelector('[aria-pressed=true]').textContent);
